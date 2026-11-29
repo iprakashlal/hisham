@@ -2,12 +2,12 @@
   "template": "portfolio",
   "name": "Hisham",
   "version": 1,
-  "admin": "admin.html",
-  "exportedAt": "2026-11-28T18:46:21.073Z",
+  "admin": "studio.html",
+  "exportedAt": "2026-11-29T09:30:11.298Z",
   "generator": "Site Studio",
   "studioBuild": {
-    "id": "a65d1cd",
-    "at": "2026-11-28T18:27:20.301Z"
+    "id": "ff35b8e",
+    "at": "2026-11-29T09:17:27.593Z"
   },
   "badge": "1qt9bdp",
   "menu": {
